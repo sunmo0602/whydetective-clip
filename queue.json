@@ -1,0 +1,41 @@
+{
+ "order": [
+  "12/20 머릿니",
+  "12/21 지네",
+  "12/22 갯가재",
+  "12/23 사마귀",
+  "12/24 옴진드기"
+ ],
+ "items": {
+  "12/20 머릿니": {
+   "text": "머리를 감아도 머릿니가 안 떨어지는 이유. 물속에 6시간 잠겨도 살아남은 실험이 있어요. #머릿니 #벌레 #과학 #3D #원리탐정\n\n🎵 Music: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "media": [
+    "https://raw.githubusercontent.com/sunmo0602/whydetective-clip/main/v/1.mp4"
+   ]
+  },
+  "12/21 지네": {
+   "text": "지네는 입이 아니라 다리로 뭅니다. 물리면 왜 그렇게 아플까요? 숨쉬기 힘들거나 온몸에 두드러기가 나면 바로 119. #지네 #벌레 #과학 #3D #원리탐정\n\n🎵 Music: Cartoon Hoedown - Media Right Productions",
+   "media": [
+    "https://raw.githubusercontent.com/sunmo0602/whydetective-clip/main/v/2.mp4"
+   ]
+  },
+  "12/22 갯가재": {
+   "text": "유리도 깬다는 공작갯가재의 주먹. 팔 속에 스프링이 있어요. #갯가재 #바다생물 #과학 #3D #원리탐정",
+   "media": [
+    "https://raw.githubusercontent.com/sunmo0602/whydetective-clip/main/v/3.mp4"
+   ]
+  },
+  "12/23 사마귀": {
+   "text": "수컷 사마귀는 머리를 먹혀도 왜 멈추지 않을까요? #사마귀 #곤충 #과학 #3D #원리탐정\n\n🎵 Music: \"Amazing Plan\" Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "media": [
+    "https://raw.githubusercontent.com/sunmo0602/whydetective-clip/main/v/4.mp4"
+   ]
+  },
+  "12/24 옴진드기": {
+   "text": "피부 속에 굴을 파는 벌레, 왜 밤에 더 가려울까요? 계속 가려우면 피부과 진료를 받으세요. #옴진드기 #피부 #과학 #3D #원리탐정\n\n🎵 Music: Brain Trust - Wayne Jones",
+   "media": [
+    "https://raw.githubusercontent.com/sunmo0602/whydetective-clip/main/v/5.mp4"
+   ]
+  }
+ }
+}
